@@ -1,0 +1,44 @@
+.card {
+    border-radius: var(--radius-lg);
+    transition: all var(--transition-base);
+    width: 100%;
+}
+
+.card--padded {
+    padding: var(--space-6);
+}
+
+.card--default {
+    background: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+}
+
+.card--default:hover {
+    border-color: rgba(201, 169, 98, 0.12);
+}
+
+.card--glass {
+    background: var(--glass-bg);
+    backdrop-filter: var(--backdrop-blur);
+    -webkit-backdrop-filter: var(--backdrop-blur);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+}
+
+.card--gradient {
+    background: var(--gradient-card);
+    border: 1px solid var(--color-border);
+}
+
+.card--accent {
+    background: var(--gradient-primary);
+    color: #1a1a1a;
+    border: none;
+}
+
+.card--premium {
+    background: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+    border-top: 2px solid var(--color-accent);
+    box-shadow: var(--shadow-glow);
+}
